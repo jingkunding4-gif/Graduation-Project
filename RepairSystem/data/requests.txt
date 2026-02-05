@@ -1,0 +1,5 @@
+1|Dell Latitude 5420|Screen flickering and vertical lines.|In Progress
+2|HP LaserJet Pro|Constant paper jam in Tray 2.|Fixed
+3|Logitech MX Master|Left click button not responding.|Closed
+4|Cisco Router 2911|Overheating and frequent reboots.|New
+5|Lenovo ThinkCentre|System fails to boot; blue screen error.|New

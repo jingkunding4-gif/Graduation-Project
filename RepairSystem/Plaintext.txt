@@ -1,0 +1,15 @@
+RepairSystem/
+│
+├── data/
+│   └── requests.txt         # 自动生成的数据文件
+├── src/
+│   ├── __init__.py          # 使其成为 Python 包
+│   ├── models.py            # 数据模型与枚举
+│   ├── interfaces.py        # 抽象基类 (DIP 核心)
+│   ├── repository.py        # 文本文件存储实现
+│   ├── service.py           # 业务逻辑
+│   └── main.py              # CLI 入口
+├── tests/
+│   ├── __init__.py
+│   └── test_service.py      # 单元测试
+└── run.py                   # 项目启动脚本
